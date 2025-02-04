@@ -97,7 +97,7 @@ this.ScenarioInitialize(scenarioInfo);
   testRunner.And("I click on My Account Menu", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 7
-  testRunner.And("I enter Email as \"Smithavihu123@gmail.com\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
+  testRunner.And("I enter Email as \"Smithavihu1298@gmail.com\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 8
   testRunner.And("I enter Password as \"Diyaba@2026\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
@@ -112,10 +112,10 @@ this.ScenarioInitialize(scenarioInfo);
   testRunner.And("I click Account details from right menu", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 12
-  testRunner.And("I update Firstname as \"Smitha\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
+  testRunner.And("I update Firstname as \"Smithae\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 13
-  testRunner.And("I update lastname as \"Gowda\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
+  testRunner.And("I update lastname as \"Gowda1\"", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "And ");
 #line hidden
 #line 14
   testRunner.When("I click Save changes", ((string)(null)), ((TechTalk.SpecFlow.Table)(null)), "When ");
