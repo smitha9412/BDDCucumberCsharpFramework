@@ -4,8 +4,8 @@
 Scenario: Verify Update Account Page
 	 Given I Open the URL
 	 And I click on My Account Menu
-	 And I enter Email as "Smithavihu1888@gmail.com"
-	 And I enter Password as "Diyaba@2027"
+	 And I enter Email as "Smithaerty34@gmail.com"
+	 And I enter Password as "Diya12345@2029"
 	 And I click Register button
 	 And I should navigate to My account details page
 	 And I click Account details from right menu
