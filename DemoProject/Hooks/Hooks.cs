@@ -5,9 +5,11 @@ using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
 using DemoProject.Utility;
 using TechTalk.SpecFlow;
+using NUnit.Framework;
 
 namespace DemoProject.Hooks
 {
+    [Parallelizable(ParallelScope.Self)]  // Each scenario runs in parallel
     [Binding]
     public sealed class Hooks :ExtentReport 
     {
